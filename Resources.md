@@ -17,6 +17,7 @@
 
 # Accessibility
 ## Code-y stuff
+[Libraries For Building Data Visualizations](https://www.fastcompany.com/3029760/the-five-best-libraries-for-building-data-vizualizations)
 ### Color in Data Visualization
 [The viridis color palettes](https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html)
 ### Line charts
