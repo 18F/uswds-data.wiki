@@ -14,9 +14,9 @@
 * [Treemap guidance](https://www.dataplusscience.com/UsingTreemaps.html)
 
 ## Accessibility
-### Codey stuff
+### Code-y stuff
 #### Color in Data Visualization
 [The viridis color palettes](https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html)
 #### Line charts
 [Accessible D3 Line Chart with the HTML Audio API + JQuery DataTables](http://bl.ocks.org/aholachek/6e18a82c0f0ada144b854f788c07d7a4)
-### Designy stuff
+### Design-y stuff
