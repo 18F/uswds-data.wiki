@@ -1,0 +1,22 @@
+# Data visualization resources
+
+## General guidance
+* [Guidelines for a better data visualization](https://medium.com/humansystemsdata/guidelines-for-a-better-data-visualization-d92224313b3c) and [the original PDF here](https://pdfs.semanticscholar.org/2a7f/2d48aff2463a8e4e715e448b1b449abf917f.pdf)
+* [IBM's Design Language for Data Visualization](https://www.ibm.com/design/language/experience/data-visualization)
+* [Urban Institute Data Visualization Styleguide](http://urbaninstitute.github.io/graphics-styleguide/)
+* [Shopify's Styleguide](https://polaris.shopify.com/visuals/data-visualizations#navigation)
+* [gov.uk's collection of data visualization](https://insidegovuk.blog.gov.uk/2014/06/18/data-visualising-how-departmental-content-is-being-viewed/)
+## Specific types of data visualizations
+### Area charts
+### Bar charts
+### Line charts
+### Treemaps
+* [Treemap guidance](https://www.dataplusscience.com/UsingTreemaps.html)
+
+## Accessibility
+### Codey stuff
+#### Color in Data Visualization
+[The viridis color palettes](https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html)
+#### Line charts
+[Accessible D3 Line Chart with the HTML Audio API + JQuery DataTables](http://bl.ocks.org/aholachek/6e18a82c0f0ada144b854f788c07d7a4)
+### Designy stuff

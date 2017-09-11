@@ -1,6 +1,0 @@
-# Data visualization resources
-- IBM's design language for data vis https://www.ibm.com/design/language/experience/data-visualization
-- Urban Institute Data vis Styleguide http://urbaninstitute.github.io/graphics-styleguide/
-- Shopify's styleguide: https://polaris.shopify.com/visuals/data-visualizations#navigation
-- Treemap guidance https://www.dataplusscience.com/UsingTreemaps.html
-- gov.uk's collection of guidance https://insidegovuk.blog.gov.uk/2014/06/18/data-visualising-how-departmental-content-is-being-viewed/
