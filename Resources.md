@@ -1,6 +1,7 @@
 # Data visualization resources
 
 ## General guidance
+* The OG [Edward Tufte](https://www.edwardtufte.com/tufte/books_vdqi) 
 * [CFPB has a robust guide](https://cfpb.github.io/design-manual/data-visualization/data-visualization.html)
 * [Guidelines for a better data visualization](https://medium.com/humansystemsdata/guidelines-for-a-better-data-visualization-d92224313b3c) and [the original PDF here](https://pdfs.semanticscholar.org/2a7f/2d48aff2463a8e4e715e448b1b449abf917f.pdf)
 * [IBM's Design Language for Data Visualization](https://www.ibm.com/design/language/experience/data-visualization)
