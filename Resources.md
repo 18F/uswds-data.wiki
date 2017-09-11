@@ -1,16 +1,19 @@
 # Data visualization resources
 
-## General guidance
-* The OG [Edward Tufte](https://www.edwardtufte.com/tufte/books_vdqi) 
+### Styleguides
 * [CFPB has a robust guide](https://cfpb.github.io/design-manual/data-visualization/data-visualization.html)
 * [Guidelines for a better data visualization](https://medium.com/humansystemsdata/guidelines-for-a-better-data-visualization-d92224313b3c) and [the original PDF here](https://pdfs.semanticscholar.org/2a7f/2d48aff2463a8e4e715e448b1b449abf917f.pdf)
 * [IBM's Design Language for Data Visualization](https://www.ibm.com/design/language/experience/data-visualization)
 * [Urban Institute Data Visualization Styleguide](http://urbaninstitute.github.io/graphics-styleguide/)
 * [Shopify's Styleguide](https://polaris.shopify.com/visuals/data-visualizations#navigation)
+* [The Sunlight Foundation’s Data Visualization Style Guidelines](https://sunlightfoundation.com/2014/03/12/datavizguide/)
+### General guidance
+* The OG [Edward Tufte](https://www.edwardtufte.com/tufte/books_vdqi) 
 * [gov.uk's collection of data visualization](https://insidegovuk.blog.gov.uk/2014/06/18/data-visualising-how-departmental-content-is-being-viewed/)
 * [Data + Design: a simple introduction to preparing and visualizing information](https://infoactive.co/data-design)
 * [Data Visualization Checklist](http://stephanieevergreen.com/wp-content/uploads/2014/05/DataVizChecklist_May2014.pdf)
 * [Duke's Data Visualization "Chart Dos and Don'ts"](http://guides.library.duke.edu/datavis/topten)
+* [More Dos and Don'ts](https://www.klipfolio.com/blog/business-dashboard-design-data-visualization)
 ## Specific types of data visualizations
 ### Area charts
 ### Bar charts
