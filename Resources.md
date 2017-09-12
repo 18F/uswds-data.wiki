@@ -15,6 +15,7 @@
 * [Duke's Data Visualization "Chart Dos and Don'ts"](http://guides.library.duke.edu/datavis/topten)
 * [More Dos and Don'ts](https://www.klipfolio.com/blog/business-dashboard-design-data-visualization)
 * [Queensland Government Statistician's Office: Presenting statistical information – Graphs](http://www.qgso.qld.gov.au/about-statistics/presentation/presenting-stat-info-graphs.pdf)
+* [Another PDF, this oe from Notre Dame](https://www3.nd.edu/~pkamat/pdf/graphs.pdf)
 ## Specific types of data visualizations
 ### Area charts
 ### Bar charts
